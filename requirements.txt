@@ -1,0 +1,5 @@
+pandas
+requests
+openpyxl
+pydataxm
+python-dotenv
